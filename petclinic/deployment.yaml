@@ -15,7 +15,7 @@ spec:
       containers:
         - name: petclinic
           # 임시값. CI가 실행되면 실제 ECR 주소(Commit SHA 태그)로 자동 변경
-          image: 471730255951.dkr.ecr.ap-northeast-2.amazonaws.com/petclinic:d8cd69b0ee245f5eca4b8c1ec018f2b6a02a6737
+          image: 471730255951.dkr.ecr.ap-northeast-2.amazonaws.com/petclinic:0820aa2c3690869ba63af37ee2315c0f07f001bc
           ports:
             - containerPort: 8080
           # Pod가 트래픽을 받을 준비가 되었는지 확인 (Spring Boot Actuator)
